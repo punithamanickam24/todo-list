@@ -1,0 +1,67 @@
+*{
+    padding:0%;
+    margin: 0%;
+    font-family: 'poppins',sans-serif;
+}
+body{
+    background-color: gainsboro;
+    
+}
+.head{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+.input-container{
+    width: 500px;
+    display: flex;
+    align-items: center;
+    border: 2px solid;
+    border-radius: 15px;
+    background-color: white;
+    margin: 8px;
+    margin-top: 40px;
+  
+    
+}
+#todoinput{
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 15px
+    
+}
+.input-container input{
+    flex: 1;
+    padding: 4px;
+    font-size: 15px;
+}
+.input-container button{
+    color: green;
+    background-color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 25px;
+    border-radius: 15px; 
+   
+}
+
+#tasklist{
+    margin-top: 20px;
+}
+#tasklist div{
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 8px;
+}
+#tasklist button{
+    cursor: pointer;
+    background-color: red;
+    color: black;
+    border: none;
+    
+}
+    
